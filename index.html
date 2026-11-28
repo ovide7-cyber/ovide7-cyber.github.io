@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio SIO — Johan MERAND</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#accueil" class="nav-logo" onclick="showPage('accueil')">⟨<span>SIO</span>⟩</a>
+  <div class="nav-links">
+    <button onclick="showPage('accueil')" class="nav-btn active" id="btn-accueil">Accueil</button>
+    <button onclick="showPage('competences')" class="nav-btn" id="btn-competences">Compétences</button>
+    <button onclick="showPage('projets')" class="nav-btn" id="btn-projets">Projets</button>
+    <button onclick="showPage('stages')" class="nav-btn" id="btn-stages">Stages</button>
+    <button onclick="showPage('veille')" class="nav-btn" id="btn-veille">Veille</button>
+    <button onclick="showPage('cv')" class="nav-btn" id="btn-cv">CV</button>
+    <button onclick="showPage('contact')" class="nav-btn" id="btn-contact">Contact</button>
+  </div>
+</nav>
+
+<div class="page-container">
+
+<!-- ================= ACCUEIL ================= -->
+<section id="accueil" class="content-page active">
+  <div class="hero-flex">
+    <div>
+      <h1>Johan MERAND</h1>
+      <p style="font-size:1.2rem; color:var(--text-muted); max-width:540px;">
+        Salut ! Je suis en 2ème année de BTS Services Informatiques aux Organisations, option SISR (Solutions d'Infrastructure, Systèmes et Réseaux). Ce portfolio regroupe mes projets, mes stages et ma veille techno.
+      </p>
+      <a class="btn-action" href="#projets" onclick="showPage('projets')">Voir mes projets</a>
+      <a class="btn-action ghost" href="#cv" onclick="showPage('cv')">Mon CV</a>
+    </div>
+    <div class="card" style="flex:1; text-align:center;">
+      <h3>Promotion 2025-2027</h3>
+      <p>Lycée La Joliverie<br>Saint-Sébastien-sur-Loire (Nantes)</p>
+      <p class="muted" style="margin-top:12px">Je cherche un stage du 4 janvier au 12 février 2027.</p>
+    </div>
+  </div>
+
+  <h2 class="sub">En quelques chiffres</h2>
+  <div class="grid-4">
+    <div class="card stat"><b>2 ans</b><span>de BTS SIO option SISR</span></div>
+    <div class="card stat"><b>3</b><span>projets réalisés en cours</span></div>
+    <div class="card stat"><b>3</b><span>sujets de veille techno</span></div>
+    <div class="card stat"><b>6 sem.</b><span>de stage chez ACB (mai-juin 2026)</span></div>
+  </div>
+
+  <h2 class="sub">Mon parcours</h2>
+  <div class="timeline">
+    <div class="tl-item"><span class="date">2022</span><h3>Brevet des collèges + certification PIX</h3><p>Collège Ernest Renan, Saint-Herblain. Ma certification PIX valide mes bases en informatique et en numérique.</p></div>
+    <div class="tl-item"><span class="date">2025</span><h3>Bac général (spécialités Maths et NSI)</h3><p>Lycée Livet, Nantes. C'est avec la spé NSI que j'ai accroché à l'informatique et au code, ce qui m'a donné envie de faire un BTS SIO.</p></div>
+    <div class="tl-item"><span class="date">2025 → aujourd'hui</span><h3>BTS SIO option SISR</h3><p>Lycée La Joliverie. On voit les systèmes, les réseaux, la sécurité, les services et les bases de données, avec beaucoup de pratique en projet.</p></div>
+    <div class="tl-item"><span class="date">Mai-juin 2026</span><h3>Premier stage au service informatique d'ACB</h3><p>6 semaines à Nantes : déploiement de postes Windows 11 et support utilisateur.</p></div>
+    <div class="tl-item"><span class="date">Janvier-février 2027</span><h3>Stage de 2ème année (recherché)</h3><p>Du 4 janvier au 12 février 2027, en administration systèmes et réseaux.</p></div>
+  </div>
+</section>
+
+<!-- ================= COMPETENCES ================= -->
+<section id="competences" class="content-page">
+  <h2>Mes compétences</h2>
+  <p class="intro">Voilà tout ce que j'ai appris et utilisé pendant le BTS, en cours, en projet et en stage.</p>
+
+  <div class="grid-3">
+    <div class="card"><h3>Systèmes</h3>
+      <span class="tag">Windows 10 / 11</span><span class="tag">Linux Fedora</span><span class="tag">Windows Server</span><span class="tag">Rocky Linux</span><span class="tag">Debian</span>
+      <p class="muted" style="margin-top:8px">Installation, configuration et administration des postes de travail et des serveurs.</p></div>
+    <div class="card"><h3>Réseau</h3>
+      <span class="tag">Modèle OSI</span><span class="tag">TCP/IP</span><span class="tag">Switchs Cisco</span><span class="tag">Routeurs Cisco</span><span class="tag">Packet Tracer</span>
+      <p class="muted" style="margin-top:8px">Je configure des switchs et des routeurs Cisco et je simule mes réseaux sur Packet Tracer avant de les monter.</p></div>
+    <div class="card"><h3>Sécurité</h3>
+      <span class="tag">Cryptographie</span><span class="tag">Firewall</span><span class="tag">Wi-Fi RADIUS</span><span class="tag">VPN (côté client)</span>
+      <p class="muted" style="margin-top:8px">Protection des accès, authentification et chiffrement des échanges.</p></div>
+    <div class="card"><h3>Services</h3>
+      <span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">HTTP</span><span class="tag">FTP</span><span class="tag">MySQL</span><span class="tag">Samba</span>
+      <p class="muted" style="margin-top:8px">Mise en place des services de base d'une infrastructure.</p></div>
+    <div class="card"><h3>Bases de données</h3>
+      <span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Oracle</span>
+      <p class="muted" style="margin-top:8px">Je sais écrire des requêtes SQL et je connais deux SGBD.</p></div>
+    <div class="card"><h3>Développement</h3>
+      <span class="tag">Python</span><span class="tag">HTML / CSS<span class="tag">PowerShell</span><span class="tag">Scripts Linux</span>
+      <p class="muted" style="margin-top:8px">Surtout pour automatiser des tâches d'admin, comme dans mon projet Python.</p></div>
+    <div class="card"><h3>Conteneurs</h3>
+      <span class="tag">Docker</span><span class="tag">Docker Compose</span>
+      <p class="muted" style="margin-top:8px">Déploiement d'applications dans des conteneurs.</p></div>
+    <div class="card"><h3>Travail collaboratif</h3>
+      <span class="tag">Trello</span><span class="tag">Google Drive</span><span class="tag">OneDrive</span>
+      <p class="muted" style="margin-top:8px">Pour organiser les projets de groupe et partager les documents.</p></div>
+  </div>
+
+  <h2 class="sub">Les 6 compétences du référentiel BTS SIO</h2>
+  <p class="intro">Ce sont celles que l'épreuve E5 évalue. </p>
+  <div class="grid-2">
+    <details><summary>Gérer le patrimoine informatique</summary><ul>
+      <li>Recenser et identifier les ressources numériques</li><li>Exploiter des référentiels, normes et standards</li><li>Mettre en place et vérifier les niveaux d'habilitation d'un service</li><li>Vérifier la continuité d'un service</li><li>Gérer des sauvegardes</li><li>Vérifier le respect des règles d'utilisation des ressources numériques</li></ul></details>
+    <details><summary>Répondre aux incidents et aux demandes d'assistance</summary><ul>
+      <li>Collecter, suivre et orienter des demandes</li><li>Traiter des demandes sur les services réseau et système, applicatifs</li><li>Traiter des demandes concernant les applications</li></ul></details>
+    <details><summary>Développer la présence en ligne de l'organisation</summary><ul>
+      <li>Valoriser l'image de l'organisation sur les médias numériques</li><li>Référencer les services en ligne et mesurer leur visibilité</li><li>Participer à l'évolution d'un site web</li></ul></details>
+    <details><summary>Travailler en mode projet</summary><ul>
+      <li>Analyser les objectifs et l'organisation d'un projet</li><li>Planifier les activités</li><li>Évaluer les indicateurs de suivi et analyser les écarts</li></ul></details>
+    <details><summary>Mettre à disposition des utilisateurs un service informatique</summary><ul>
+      <li>Réaliser les tests d'intégration et d'acceptation</li><li>Déployer un service</li><li>Accompagner les utilisateurs dans la mise en place d'un service</li></ul></details>
+    <details><summary>Organiser son développement professionnel</summary><ul>
+      <li>Mettre en place son environnement d'apprentissage personnel</li><li>Mettre en œuvre des outils et stratégies de veille</li><li>Gérer son identité professionnelle</li><li>Développer son projet professionnel</li></ul></details>
+  </div>
+
+  <h2 class="sub">Mes qualités</h2>
+  <div class="grid-2">
+    <div class="card"><h3>Ce qui me sert en informatique</h3><ul class="list"><li><b>Rigueur</b> : en admin réseau, une erreur de config peut tout casser, donc je vérifie.</li><li><b>Esprit d'équipe</b> : la plupart de mes projets se font en groupe.</li><li><b>Capacité d'adaptation</b> : mes stages et missions m'ont fait changer de contexte plusieurs fois.</li></ul></div>
+    
+  </div>
+</section>
+
+<!-- ================= PROJETS ================= -->
+<section id="projets" class="content-page">
+  <h2>Réalisations</h2>
+  <p class="intro">Mes trois gros projets de BTS. Pour chacun, je note ce que j'ai fait, les outils utilisés et les compétences du référentiel travaillées.</p>
+
+  <article class="card projet">
+    <div class="projet-head"><h3>#01 Projet Python : gestion d'utilisateurs via un CSV</h3><span class="date">05/01/2026 → 08/01/2026</span></div>
+    <p>Le but : arrêter de créer les comptes un par un à la main. J'ai écrit un script d'automatisation qui lit un fichier CSV et gère les utilisateurs à partir de son contenu.</p>
+    <div class="cols">
+      <div><h4>Ce que j'ai fait</h4><ul class="list"><li>Lecture et traitement du fichier CSV avec Python</li><li>Création automatique des comptes utilisateurs à partir des lignes</li><li>Vérifications pour éviter les erreurs (champs vides, doublons)</li><li>Tests du script avant de le « déployer »</li></ul></div>
+      <div><h4>Ce que j'ai appris</h4><p>Automatiser fait gagner énormément de temps et évite les fautes de frappe. J'ai aussi vu qu'il faut bien tester un script avant de le lancer sur de vrais comptes.</p></div>
+    </div>
+    <p style="margin-top:14px"><span class="tag">Python</span><span class="tag">CSV</span><span class="tag">Gestion des utilisateurs</span><span class="tag">Automatisation</span></p>
+  </article>
+
+  <article class="card projet">
+    <div class="projet-head"><h3>#02 Projet GSB : infrastructure complète</h3><span class="date">05/01/2026 → 08/01/2026</span></div>
+    <p>On a monté l'infrastructure réseau et les services d'une entreprise fictive, GSB. C'est le projet le plus complet : réseau, serveurs, services et droits d'accès.</p>
+    <div class="cols">
+      <div><h4>Ce que j'ai fait</h4><ul class="list"><li>Recensement des ressources : machines, serveurs, services</li><li>Configuration réseau (switchs, routeurs Cisco, simulation Packet Tracer)</li><li>Installation de serveurs Windows Server et Linux (Rocky, Debian)</li><li>Mise en place de services : DNS, DHCP, Samba…</li><li>Gestion des habilitations : qui a accès à quoi</li></ul></div>
+      <div><h4>Ce que j'ai appris</h4><p>Faire marcher tous les services ensemble est plus dur que de les installer un par un. J'ai aussi appris à planifier le travail et à répartir les tâches dans le groupe, avec un suivi sur Trello.</p></div>
+    </div>
+    <p style="margin-top:14px"><span class="tag">Réseau</span><span class="tag">Windows Server</span><span class="tag">Linux</span><span class="tag">Cisco</span><span class="tag">DNS / DHCP</span><span class="tag">Samba</span><span class="tag">Travail en équipe</span></p>
+  </article>
+
+  <article class="card projet">
+    <div class="projet-head"><h3>#03 Projet Docker : applications conteneurisées</h3><span class="date">07/04/2026 → 10/04/2026</span></div>
+    <p>Ici j'ai déployé des applications dans des conteneurs avec Docker Compose. C'est beaucoup plus rapide à installer et à refaire qu'avec des machines virtuelles.</p>
+    <div class="cols">
+      <div><h4>Ce que j'ai fait</h4><ul class="list"><li>Écriture d'un fichier <code>docker-compose.yml</code> pour lancer plusieurs services en même temps</li><li>Tests d'intégration et d'acceptation du service déployé</li><li>Vérification des conditions de continuité : le service redémarre-t-il bien ?</li><li>Respect des règles d'utilisation et des accès</li></ul></div>
+      <div><h4>Ce que j'ai appris</h4><p>Un conteneur, c'est léger et reproductible : si ça marche chez moi, ça marche ailleurs. Je comprends mieux pourquoi c'est aussi utilisé en entreprise.</p></div>
+    </div>
+    <p style="margin-top:14px"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">Conteneurs</span><span class="tag">Déploiement</span></p>
+  </article>
+</section>
+
+<!-- ================= STAGES ================= -->
+<section id="stages" class="content-page">
+  <h2>Expériences en entreprise</h2>
+  <p class="intro">Mon stage de BTS et ma recherche de stage pour la 2ème année.</p>
+
+  <div class="card projet" style="border-color:var(--accent)">
+    <div class="projet-head"><h3>Stage au service informatique : ACB, Nantes</h3><span class="date">11/05/2026 → 19/06/2026 · 6 semaines</span></div>
+    <div class="cols">
+      <div><h4>Déploiement technique</h4><p>J'ai installé et configuré des stations de travail sous Windows 11, côté matériel et côté logiciel.</p></div>
+      <div><h4>Support utilisateur</h4><p>J'ai résolu des incidents de niveau 1 et j'ai accompagné les employés quand ils recevaient leur nouveau poste.</p></div>
+    </div>
+    <h4>Ce que ça m'a apporté</h4>
+    <ul class="list"><li>Voir comment un vrai service informatique s'organise au quotidien</li><li>Apprendre à expliquer les choses simplement à des gens qui ne sont pas techniques</li><li>Gérer plusieurs demandes à la fois en gardant de la rigueur</li></ul>
+    <p style="margin-top:12px"><span class="tag">Windows 11</span><span class="tag">Support N1</span><span class="tag">Déploiement</span><span class="tag">Accompagnement utilisateurs</span></p>
+  </div>
+
+  <h2 class="sub">Ma recherche de stage 2027</h2>
+  <div class="card" style="border-color:var(--accent)">
+    <h3>Du 4 janvier au 12 février 2027</h3>
+    <p>Je cherche un stage en <b>administration systèmes et réseaux</b>, de préférence dans une entreprise avec un vrai parc informatique et des serveurs. J'aimerais mettre en pratique mes compétences en Windows Server, Linux et Cisco, et progresser sur la supervision, la sécurité et la virtualisation.</p>
+    <a class="btn-action" href="#contact" onclick="showPage('contact')">Me contacter</a>
+  </div>
+</section>
+
+<!-- ================= VEILLE ================= -->
+<section id="veille" class="content-page">
+  <h2>Veille technologique</h2>
+  <p class="intro">J'ai choisi trois sujets liés aux réseaux, qui vont changer le métier d'admin réseau dans les prochaines années.</p>
+
+  <div class="veille-tabs">
+    <button onclick="switchVeille('v1')" id="tab-v1" class="nav-btn active">6G et Térahertz</button>
+    <button onclick="switchVeille('v2')" id="tab-v2" class="nav-btn">Wi-Fi 7 / 802.11be</button>
+    <button onclick="switchVeille('v3')" id="tab-v3" class="nav-btn">SDN et NFV</button>
+    <button onclick="switchVeille('v4')" id="tab-v4" class="nav-btn">Méthode et outils</button>
+  </div>
+
+  <!-- 6G -->
+  <div id="content-v1" class="veille-content active">
+    <div class="card">
+      <h3>La 6G et les ondes Térahertz : vers 2030</h3>
+      <p>La 6G sera la prochaine génération de réseaux mobiles. Elle doit succéder à la 5G vers 2030, et les travaux de normalisation sont déjà lancés (3GPP, cadre IMT-2030 de l'UIT-R).</p>
+      <a class="btn-action" href="Introduction_DE_LA_6G.pdf" target="_blank" rel="noopener">Voir mon diaporama (PDF)</a>
+    </div>
+
+    <h2 class="sub">Un saut quantitatif majeur</h2>
+    <div class="grid-3">
+      <div class="card stat"><b>1 Tb/s</b><span>Débit maximal, jusqu'à 50 fois plus rapide que la 5G</span></div>
+      <div class="card stat"><b>&lt; 100 µs</b><span>Latence cible, soit un temps de réponse divisé par 10</span></div>
+      <div class="card stat"><b>10 millions</b><span>d'appareils connectés par km²</span></div>
+    </div>
+    <div class="table-wrap" style="margin-top:22px"><table class="compare">
+      <thead><tr><th></th><th>5G</th><th>6G (objectif)</th></tr></thead>
+      <tbody>
+        <tr><td>Débit maximal</td><td>20 Gb/s</td><td>1 Tb/s</td></tr>
+        <tr><td>Latence</td><td>~1 ms</td><td>&lt; 100 µs</td></tr>
+        <tr><td>Densité d'appareils</td><td>1 million / km²</td><td>10 millions / km²</td></tr>
+        <tr><td>Fréquences</td><td>Jusqu'à ~100 GHz (ondes millimétriques)</td><td>0,1 à 10 THz</td></tr>
+      </tbody></table></div>
+
+    <h2 class="sub">Les 4 piliers technologiques</h2>
+    <div class="grid-2">
+      <div class="card"><h3>Fréquences Térahertz</h3><p>Bande ultra-haute de 0,1 à 10 THz. Il y a énormément de bande passante, mais ces ondes portent moins loin et passent mal les obstacles, donc il faudra beaucoup d'antennes.</p></div>
+      <div class="card"><h3>Intelligence artificielle</h3><p>L'IA est intégrée de base au réseau pour l'optimiser toute seule : répartition de la charge, gestion des ressources radio, détection de problèmes.</p></div>
+      <div class="card"><h3>Réseaux non terrestres</h3><p>Couverture mondiale grâce aux satellites, pour les zones où il n'y a pas d'antennes (campagne, mer, montagne).</p></div>
+      <div class="card"><h3>Sécurité quantique</h3><p>Une cryptographie de nouvelle génération pour résister aux futurs ordinateurs quantiques.</p></div>
+    </div>
+
+    <h2 class="sub">La technologie ISAC</h2>
+    <div class="card">
+      <p>ISAC veut dire <i>Integrated Sensing And Communication</i> : le réseau sert aussi de radar.</p>
+      <ul class="list" style="margin-top:10px">
+        <li><b>Sensing :</b> fusion entre les capteurs et le réseau</li>
+        <li><b>Radar :</b> cartographie de l'environnement en direct</li>
+        <li><b>Temps réel :</b> détection de mouvement</li>
+        <li><b>Efficacité :</b> pas besoin d'ajouter des capteurs</li>
+      </ul>
+    </div>
+
+    <h2 class="sub">L'enjeu de la Green 6G</h2>
+    <div class="grid-3">
+      <div class="card"><h3>Efficacité énergétique</h3><p>Objectif : une efficacité 100 fois supérieure par bit transmis.</p></div>
+      <div class="card"><h3>Matériaux avancés</h3><p>Des antennes basse consommation.</p></div>
+      <div class="card"><h3>Gestion intelligente</h3><p>Extinction dynamique des équipements, gérée par l'IA.</p></div>
+    </div>
+
+    <h2 class="sub">Ce que j'en retiens pour mon métier</h2>
+    <div class="note">Un admin réseau devra gérer des infrastructures de plus en plus virtualisées et automatisées, avec de l'IA et un fort besoin de sécurité. Ça rejoint mes autres veilles (SDN/NFV) et ce que je vois en cours.</div>
+
+    <h2 class="sub">Mes sources</h2>
+    <ul class="list source-list">
+      <li>Ericsson : 6G standardization timeline and RAN decisions</li>
+      <li>ABI Research : A Grounded Outlook for 6G Commercialization</li>
+      <li>IDTechEx : 6G Market 2026-2036, Technology and Trends</li>
+      <li>5G-mag : Release 21 et cadre ITU-R IMT-2030</li>
+    </ul>
+  </div>
+
+  <!-- WIFI 7 -->
+  <div id="content-v2" class="veille-content">
+    <div class="card">
+      <h3>Wi-Fi 7 : la performance « presque comme un câble Ethernet »</h3>
+      <p>Le Wi-Fi 7, c'est la norme IEEE <b>802.11be</b> (« Extremely High Throughput »). Elle succède au Wi-Fi 6/6E et vise des usages exigeants : visio, réalité virtuelle, transferts de gros fichiers, applications critiques.</p>
+    </div>
+
+    <h2 class="sub">Les nouveautés techniques</h2>
+    <div class="grid-2">
+      <div class="card"><h3>MLO (Multi-Link Operation)</h3><p>L'appareil utilise plusieurs bandes en même temps (2,4 / 5 / 6 GHz). Résultat : plus de débit, moins de latence, et une connexion plus stable si une bande est perturbée.</p></div>
+      <div class="card"><h3>Canaux de 320 MHz</h3><p>Deux fois plus larges que les 160 MHz du Wi-Fi 6, dans la bande des 6 GHz.</p></div>
+      <div class="card"><h3>4096-QAM</h3><p>Plus de bits par symbole (12 contre 10 en 1024-QAM), soit environ 20 % de débit en plus quand le signal est bon.</p></div>
+      <div class="card"><h3>Multi-RU</h3><p>Un même appareil peut recevoir plusieurs blocs de fréquences, donc le spectre est mieux utilisé.</p></div>
+    </div>
+    <div class="table-wrap" style="margin-top:22px"><table class="compare">
+      <thead><tr><th></th><th>Wi-Fi 6 (802.11ax)</th><th>Wi-Fi 7 (802.11be)</th></tr></thead>
+      <tbody>
+        <tr><td>Débit théorique max</td><td>9,6 Gb/s</td><td>jusqu'à 46 Gb/s</td></tr>
+        <tr><td>Largeur de canal</td><td>160 MHz</td><td>320 MHz</td></tr>
+        <tr><td>Modulation</td><td>1024-QAM</td><td>4096-QAM</td></tr>
+        <tr><td>Multi-bandes</td><td>Une bande à la fois</td><td>MLO : plusieurs bandes en même temps</td></tr>
+      </tbody></table></div>
+
+    <h2 class="sub">Les impacts sur une infrastructure</h2>
+    <div class="grid-2">
+      <div class="card"><h3>PoE++</h3><p>Les bornes Wi-Fi 7 consomment plus. Il faut des switchs PoE++ (802.3bt) pour les alimenter par le câble réseau.</p></div>
+      <div class="card"><h3>Câblage Cat 6a</h3><p>Les débits dépassent 1 Gb/s, donc le câblage doit suivre pour ne pas devenir le goulot d'étranglement, avec des liens 2,5 / 5 / 10 Gb/s vers les bornes.</p></div>
+    </div>
+    <div class="note"><b>Étude de migration :</b> avant de passer au Wi-Fi 7 il faut vérifier les switchs (PoE++, ports multigigabit), le câblage et la compatibilité des postes clients. Beaucoup d'appareils ne sont pas encore compatibles, donc la migration se fait par étapes.</div>
+  </div>
+
+  <!-- SDN NFV -->
+  <div id="content-v3" class="veille-content">
+    <div class="card">
+      <h3>SDN et NFV : la virtualisation du réseau</h3>
+      <p>Ces deux technologies transforment le réseau en quelque chose de programmable, comme on le fait déjà avec les serveurs.</p>
+    </div>
+    <div class="grid-2" style="margin-top:22px">
+      <div class="card"><h3>SDN (Software-Defined Networking)</h3><p>On sépare le <b>plan de contrôle</b> (qui décide où envoyer les paquets) du <b>plan de données</b> (qui les transporte). Un contrôleur central pilote tous les équipements, par exemple avec le protocole <b>OpenFlow</b>.</p><ul class="list" style="margin-top:8px"><li>Gestion centralisée</li><li>Automatisation des configurations</li><li>Réseau plus flexible</li></ul></div>
+      <div class="card"><h3>NFV (Network Functions Virtualization)</h3><p>Les fonctions réseau (firewall, routeur, répartiteur de charge) tournent sous forme de <b>VNF</b> sur des serveurs standards, au lieu d'équipements dédiés. Le cadre est défini par l'<b>ETSI NFV</b>.</p><ul class="list" style="margin-top:8px"><li>Moins de matériel spécialisé</li><li>Déploiement rapide</li><li>Coûts réduits</li></ul></div>
+    </div>
+    <h2 class="sub">Le SD-WAN</h2>
+    <div class="card"><p>Le SD-WAN applique le SDN aux liaisons entre sites d'une entreprise. Il choisit automatiquement le meilleur lien (fibre, 4G/5G, MPLS) selon l'application et la qualité de la connexion. J'ai étudié ce cas pour voir comment relier plusieurs sites sans équipement coûteux.</p></div>
+    <div class="note">Le lien avec mes cours : on utilise déjà la virtualisation pour les serveurs, et Docker pour les applications. SDN/NFV, c'est la même logique appliquée au réseau.</div>
+  </div>
+
+  <!-- METHODE -->
+  <div id="content-v4" class="veille-content">
+    <div class="card">
+      <h3>Comment je fais ma veille</h3>
+      <ul class="list">
+        <li><b>Outils :</b> Feedly et flux RSS pour recevoir les articles automatiquement</li>
+        <li><b>Planification :</b> je regarde mes flux régulièrement et je note ce qui est utile</li>
+        <li><b>Sources :</b> sites de constructeurs et d'analystes (Ericsson, ABI Research, IDTechEx, 5G-mag), normes (3GPP, IEEE, ETSI)</li>
+        <li><b>Sortie :</b> un diaporama par sujet, puis une synthèse ici sur mon portfolio</li>
+      </ul>
+    </div>
+    <h2 class="sub">Normes et référentiels utilisés</h2>
+    <div class="grid-4">
+      <div class="card stat"><b>3GPP</b><span>Normes mobiles (4G, 5G, 6G)</span></div>
+      <div class="card stat"><b>IEEE</b><span>802.11be (Wi-Fi 7)</span></div>
+      <div class="card stat"><b>ITU-R</b><span>Cadre IMT-2030</span></div>
+      <div class="card stat"><b>ETSI</b><span>NFV</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CV ================= -->
+<section id="cv" class="content-page">
+  <h2>Mon Curriculum Vitae</h2>
+  <div style="text-align:center;">
+    <div class="card" style="display:inline-block; padding:10px; background:var(--surface2); max-width:800px;">
+      <img src="Johan_Merand_CV.png" alt="Aperçu du CV de Johan Merand" style="width:100%; border-radius:4px;">
+    </div>
+    <div><a href="Johan_Merand_CV.pdf" download class="btn-action">Télécharger le PDF</a></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="content-page">
+  <h2>Me contacter</h2>
+  <p class="intro">Je cherche un stage du 4 janvier au 12 février 2027. N'hésitez pas à m'écrire !</p>
+  <div class="card" style="max-width:600px;">
+    <p><strong>Email :</strong> j.merand@email.com</p>
+    <p><strong>LinkedIn :</strong> <a href="#" target="_blank" rel="noopener">Profil LinkedIn</a></p>
+    <p><strong>Lieu :</strong> Nantes et sa région</p>
+  </div>
+</section>
+
+</div>
+
+<footer><p>&copy; 2026 — Portfolio BTS SIO — Johan MERAND</p></footer>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll('.content-page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-links .nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  const b = document.getElementById('btn-' + id);
+  if (b) b.classList.add('active');
+  window.scrollTo(0, 0);
+}
+function switchVeille(id) {
+  document.querySelectorAll('.veille-content').forEach(c => c.classList.remove('active'));
+  document.querySelectorAll('.veille-tabs .nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('content-' + id).classList.add('active');
+  document.getElementById('tab-' + id).classList.add('active');
+}
+const start = location.hash.slice(1);
+if (start && document.getElementById(start) && document.getElementById(start).classList.contains('content-page')) showPage(start);
+</script>
+</body>
+</html>
