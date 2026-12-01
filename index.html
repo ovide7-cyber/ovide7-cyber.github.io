@@ -15,6 +15,7 @@
     <button onclick="showPage('accueil')" class="nav-btn active" id="btn-accueil">Accueil</button>
     <button onclick="showPage('competences')" class="nav-btn" id="btn-competences">Compétences</button>
     <button onclick="showPage('projets')" class="nav-btn" id="btn-projets">Projets</button>
+    <button onclick="showPage('e5')" class="nav-btn" id="btn-e5">Tableau de synthèse</button>
     <button onclick="showPage('stages')" class="nav-btn" id="btn-stages">Stages</button>
     <button onclick="showPage('veille')" class="nav-btn" id="btn-veille">Veille</button>
     <button onclick="showPage('cv')" class="nav-btn" id="btn-cv">CV</button>
@@ -46,7 +47,7 @@
   <div class="grid-4">
     <div class="card stat"><b>2 ans</b><span>de BTS SIO option SISR</span></div>
     <div class="card stat"><b>3</b><span>projets réalisés en cours</span></div>
-    <div class="card stat"><b>3</b><span>sujets de veille techno</span></div>
+    <div class="card stat"><b>6G</b><span>mon sujet de veille techno</span></div>
     <div class="card stat"><b>6 sem.</b><span>de stage chez ACB (mai-juin 2026)</span></div>
   </div>
 
@@ -79,10 +80,10 @@
       <span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">HTTP</span><span class="tag">FTP</span><span class="tag">MySQL</span><span class="tag">Samba</span>
       <p class="muted" style="margin-top:8px">Mise en place des services de base d'une infrastructure.</p></div>
     <div class="card"><h3>Bases de données</h3>
-      <span class="tag">SQL</span><span class="tag">MySQL</span>
+      <span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Oracle</span>
       <p class="muted" style="margin-top:8px">Je sais écrire des requêtes SQL et je connais deux SGBD.</p></div>
     <div class="card"><h3>Développement</h3>
-      <span class="tag">Python</span><span class="tag">HTML / CSS</span><span class="tag">PowerShell</span><span class="tag">Scripts Linux</span>
+      <span class="tag">Python</span><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span><span class="tag">PowerShell</span><span class="tag">Scripts Linux</span>
       <p class="muted" style="margin-top:8px">Surtout pour automatiser des tâches d'admin, comme dans mon projet Python.</p></div>
     <div class="card"><h3>Conteneurs</h3>
       <span class="tag">Docker</span><span class="tag">Docker Compose</span>
@@ -152,6 +153,70 @@
   </article>
 </section>
 
+<!-- ================= TABLEAU DE SYNTHESE ================= -->
+<section id="e5" class="content-page">
+  <h2>Tableau de synthèse des compétences</h2>
+  <p class="intro">Ce tableau (épreuve E5, session 2027) reprend toutes les situations présentées sur mon blog et indique les compétences du référentiel que chacune m'a permis de travailler. Un point ● veut dire que la compétence est mise en œuvre.</p>
+  <p class="muted" style="margin-bottom:20px"><b>Candidat :</b> MERAND Johan · <b>Centre de formation :</b> La Joliverie · <b>Option :</b> SISR</p>
+  <a class="btn-action" href="Tableau_synthese_Johan_Merand.pdf" download style="margin-top:0">Télécharger le tableau (PDF)</a>
+
+  <div class="table-wrap" style="margin-top:22px">
+    <table>
+      <thead><tr>
+        <th>Réalisation</th><th>Période</th>
+        <th>Gérer le patrimoine informatique</th>
+        <th>Répondre aux incidents et demandes</th>
+        <th>Présence en ligne</th>
+        <th>Travailler en mode projet</th>
+        <th>Mettre à dispo un service</th>
+        <th>Développement professionnel</th>
+      </tr></thead>
+      <tbody>
+        <tr class="group"><td colspan="8">Réalisations en cours de formation</td></tr>
+        <tr><td>Projet Python</td><td>05/01/26 au 08/01/26</td><td class="dot">●</td><td class="dot">●</td><td class="none">–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td></tr>
+        <tr><td>Projet Docker</td><td>07/04/26 au 10/04/26</td><td class="dot">●</td><td class="dot">●</td><td class="none">–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td></tr>
+        <tr><td>Projet GSB</td><td>05/01/26 au 08/01/26</td><td class="dot">●</td><td class="dot">●</td><td class="none">–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td></tr>
+        <tr class="group"><td colspan="8">Veille technologique</td></tr>
+        <tr><td>6G et ondes Térahertz</td><td>Année 2025-2026</td><td class="dot">●</td><td class="none">–</td><td class="dot">●</td><td class="dot">●</td><td class="none">–</td><td class="dot">●</td></tr>
+        <tr class="group"><td colspan="8">Réalisations en milieu professionnel, 1ère année</td></tr>
+        <tr><td>Stage chez ACB</td><td>11/05/26 au 19/06/26</td><td class="dot">●</td><td class="dot">●</td><td class="none">–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td></tr>
+        <tr class="group"><td colspan="8">Réalisations en milieu professionnel, 2ème année : à venir (stage du 4 janvier au 12 février 2027)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="sub">Le détail de chaque réalisation</h2>
+  <details><summary>Projet Python</summary><ul>
+    <li><b>Patrimoine :</b> recenser et identifier les ressources numériques, mettre en place et vérifier les niveaux d'habilitation, vérifier le respect des règles d'utilisation</li>
+    <li><b>Incidents :</b> traiter des demandes concernant les services réseau et système, applicatifs, et les applications</li>
+    <li><b>Projet :</b> analyser les objectifs, planifier les activités, évaluer les indicateurs de suivi et les écarts</li>
+    <li><b>Service :</b> tests d'intégration et d'acceptation, déploiement, accompagnement des utilisateurs</li>
+    <li><b>Développement pro :</b> environnement d'apprentissage personnel, outils et stratégies de veille</li></ul></details>
+  <details><summary>Projet Docker</summary><ul>
+    <li><b>Patrimoine :</b> recenser les ressources numériques, vérifier le respect des règles d'utilisation, mettre en place et vérifier les habilitations</li>
+    <li><b>Incidents :</b> traiter des demandes concernant les applications</li>
+    <li><b>Projet :</b> analyser les objectifs et l'organisation du projet, planifier les activités</li>
+    <li><b>Service :</b> déployer un service, réaliser les tests d'intégration et d'acceptation</li>
+    <li><b>Développement pro :</b> projet professionnel, environnement d'apprentissage personnel</li></ul></details>
+  <details><summary>Projet GSB</summary><ul>
+    <li><b>Patrimoine :</b> recenser les ressources numériques, mettre en place et vérifier les habilitations, vérifier le respect des règles d'utilisation</li>
+    <li><b>Incidents :</b> traiter des demandes concernant les services réseau et système, et les applications</li>
+    <li><b>Projet :</b> analyser les objectifs, planifier les activités, évaluer les indicateurs de suivi et les écarts</li>
+    <li><b>Service :</b> tests d'intégration et d'acceptation, déploiement, accompagnement des utilisateurs</li>
+    <li><b>Développement pro :</b> environnement d'apprentissage personnel, outils et stratégies de veille</li></ul></details>
+  <details><summary>Veille technologique : 6G et ondes Térahertz</summary><ul>
+    <li><b>Patrimoine :</b> recenser et identifier les ressources numériques, exploiter des référentiels et normes (3GPP, IEEE)</li>
+    <li><b>Présence en ligne :</b> référencer les services en ligne, participer à l'évolution du portfolio numérique</li>
+    <li><b>Projet :</b> analyser les objectifs d'une veille technologique, planifier les activités de veille</li>
+    <li><b>Développement pro :</b> outils et stratégies de veille (Feedly, flux RSS), projet professionnel, identité professionnelle</li></ul></details>
+  <details><summary>Stage chez ACB</summary><ul>
+    <li><b>Patrimoine :</b> recenser les ressources numériques, mettre en place et vérifier les habilitations, vérifier le respect des règles d'utilisation</li>
+    <li><b>Incidents :</b> traiter des demandes concernant les services réseau et système, et les applications</li>
+    <li><b>Projet :</b> analyser les objectifs et l'organisation, planifier les activités</li>
+    <li><b>Service :</b> tests d'intégration et d'acceptation, déploiement, accompagnement des utilisateurs</li>
+    <li><b>Développement pro :</b> projet professionnel, environnement d'apprentissage personnel</li></ul></details>
+</section>
+
 <!-- ================= STAGES ================= -->
 <section id="stages" class="content-page">
   <h2>Expériences en entreprise</h2>
@@ -179,12 +244,10 @@
 <!-- ================= VEILLE ================= -->
 <section id="veille" class="content-page">
   <h2>Veille technologique</h2>
-  <p class="intro">J'ai choisi trois sujets liés aux réseaux, qui vont changer le métier d'admin réseau dans les prochaines années.</p>
+  <p class="intro">J'ai choisi un sujet lié aux réseaux, qui va changer le métier d'admin réseau dans les prochaines années : la 6G.</p>
 
   <div class="veille-tabs">
     <button onclick="switchVeille('v1')" id="tab-v1" class="nav-btn active">6G et Térahertz</button>
-    <button onclick="switchVeille('v2')" id="tab-v2" class="nav-btn">Wi-Fi 7 / 802.11be</button>
-    <button onclick="switchVeille('v3')" id="tab-v3" class="nav-btn">SDN et NFV</button>
     <button onclick="switchVeille('v4')" id="tab-v4" class="nav-btn">Méthode et outils</button>
   </div>
 
@@ -238,7 +301,7 @@
     </div>
 
     <h2 class="sub">Ce que j'en retiens pour mon métier</h2>
-    <div class="note">Un admin réseau devra gérer des infrastructures de plus en plus virtualisées et automatisées, avec de l'IA et un fort besoin de sécurité. Ça rejoint mes autres veilles (SDN/NFV) et ce que je vois en cours.</div>
+    <div class="note">Un admin réseau devra gérer des infrastructures de plus en plus virtualisées et automatisées, avec de l'IA et un fort besoin de sécurité. Ça rejoint ce que je vois en cours sur la virtualisation et la sécurité.</div>
 
     <h2 class="sub">Mes sources</h2>
     <ul class="list source-list">
@@ -249,52 +312,6 @@
     </ul>
   </div>
 
-  <!-- WIFI 7 -->
-  <div id="content-v2" class="veille-content">
-    <div class="card">
-      <h3>Wi-Fi 7 : la performance « presque comme un câble Ethernet »</h3>
-      <p>Le Wi-Fi 7, c'est la norme IEEE <b>802.11be</b> (« Extremely High Throughput »). Elle succède au Wi-Fi 6/6E et vise des usages exigeants : visio, réalité virtuelle, transferts de gros fichiers, applications critiques.</p>
-    </div>
-
-    <h2 class="sub">Les nouveautés techniques</h2>
-    <div class="grid-2">
-      <div class="card"><h3>MLO (Multi-Link Operation)</h3><p>L'appareil utilise plusieurs bandes en même temps (2,4 / 5 / 6 GHz). Résultat : plus de débit, moins de latence, et une connexion plus stable si une bande est perturbée.</p></div>
-      <div class="card"><h3>Canaux de 320 MHz</h3><p>Deux fois plus larges que les 160 MHz du Wi-Fi 6, dans la bande des 6 GHz.</p></div>
-      <div class="card"><h3>4096-QAM</h3><p>Plus de bits par symbole (12 contre 10 en 1024-QAM), soit environ 20 % de débit en plus quand le signal est bon.</p></div>
-      <div class="card"><h3>Multi-RU</h3><p>Un même appareil peut recevoir plusieurs blocs de fréquences, donc le spectre est mieux utilisé.</p></div>
-    </div>
-    <div class="table-wrap" style="margin-top:22px"><table class="compare">
-      <thead><tr><th></th><th>Wi-Fi 6 (802.11ax)</th><th>Wi-Fi 7 (802.11be)</th></tr></thead>
-      <tbody>
-        <tr><td>Débit théorique max</td><td>9,6 Gb/s</td><td>jusqu'à 46 Gb/s</td></tr>
-        <tr><td>Largeur de canal</td><td>160 MHz</td><td>320 MHz</td></tr>
-        <tr><td>Modulation</td><td>1024-QAM</td><td>4096-QAM</td></tr>
-        <tr><td>Multi-bandes</td><td>Une bande à la fois</td><td>MLO : plusieurs bandes en même temps</td></tr>
-      </tbody></table></div>
-
-    <h2 class="sub">Les impacts sur une infrastructure</h2>
-    <div class="grid-2">
-      <div class="card"><h3>PoE++</h3><p>Les bornes Wi-Fi 7 consomment plus. Il faut des switchs PoE++ (802.3bt) pour les alimenter par le câble réseau.</p></div>
-      <div class="card"><h3>Câblage Cat 6a</h3><p>Les débits dépassent 1 Gb/s, donc le câblage doit suivre pour ne pas devenir le goulot d'étranglement, avec des liens 2,5 / 5 / 10 Gb/s vers les bornes.</p></div>
-    </div>
-    <div class="note"><b>Étude de migration :</b> avant de passer au Wi-Fi 7 il faut vérifier les switchs (PoE++, ports multigigabit), le câblage et la compatibilité des postes clients. Beaucoup d'appareils ne sont pas encore compatibles, donc la migration se fait par étapes.</div>
-  </div>
-
-  <!-- SDN NFV -->
-  <div id="content-v3" class="veille-content">
-    <div class="card">
-      <h3>SDN et NFV : la virtualisation du réseau</h3>
-      <p>Ces deux technologies transforment le réseau en quelque chose de programmable, comme on le fait déjà avec les serveurs.</p>
-    </div>
-    <div class="grid-2" style="margin-top:22px">
-      <div class="card"><h3>SDN (Software-Defined Networking)</h3><p>On sépare le <b>plan de contrôle</b> (qui décide où envoyer les paquets) du <b>plan de données</b> (qui les transporte). Un contrôleur central pilote tous les équipements, par exemple avec le protocole <b>OpenFlow</b>.</p><ul class="list" style="margin-top:8px"><li>Gestion centralisée</li><li>Automatisation des configurations</li><li>Réseau plus flexible</li></ul></div>
-      <div class="card"><h3>NFV (Network Functions Virtualization)</h3><p>Les fonctions réseau (firewall, routeur, répartiteur de charge) tournent sous forme de <b>VNF</b> sur des serveurs standards, au lieu d'équipements dédiés. Le cadre est défini par l'<b>ETSI NFV</b>.</p><ul class="list" style="margin-top:8px"><li>Moins de matériel spécialisé</li><li>Déploiement rapide</li><li>Coûts réduits</li></ul></div>
-    </div>
-    <h2 class="sub">Le SD-WAN</h2>
-    <div class="card"><p>Le SD-WAN applique le SDN aux liaisons entre sites d'une entreprise. Il choisit automatiquement le meilleur lien (fibre, 4G/5G, MPLS) selon l'application et la qualité de la connexion. J'ai étudié ce cas pour voir comment relier plusieurs sites sans équipement coûteux.</p></div>
-    <div class="note">Le lien avec mes cours : on utilise déjà la virtualisation pour les serveurs, et Docker pour les applications. SDN/NFV, c'est la même logique appliquée au réseau.</div>
-  </div>
-
   <!-- METHODE -->
   <div id="content-v4" class="veille-content">
     <div class="card">
@@ -302,16 +319,15 @@
       <ul class="list">
         <li><b>Outils :</b> Feedly et flux RSS pour recevoir les articles automatiquement</li>
         <li><b>Planification :</b> je regarde mes flux régulièrement et je note ce qui est utile</li>
-        <li><b>Sources :</b> sites de constructeurs et d'analystes (Ericsson, ABI Research, IDTechEx, 5G-mag), normes (3GPP, IEEE, ETSI)</li>
-        <li><b>Sortie :</b> un diaporama par sujet, puis une synthèse ici sur mon portfolio</li>
+        <li><b>Sources :</b> sites de constructeurs et d'analystes (Ericsson, ABI Research, IDTechEx, 5G-mag), normes (3GPP, UIT-R)</li>
+        <li><b>Sortie :</b> un diaporama, puis une synthèse ici sur mon portfolio</li>
       </ul>
     </div>
     <h2 class="sub">Normes et référentiels utilisés</h2>
     <div class="grid-4">
       <div class="card stat"><b>3GPP</b><span>Normes mobiles (4G, 5G, 6G)</span></div>
-      <div class="card stat"><b>IEEE</b><span>802.11be (Wi-Fi 7)</span></div>
       <div class="card stat"><b>ITU-R</b><span>Cadre IMT-2030</span></div>
-      <div class="card stat"><b>ETSI</b><span>NFV</span></div>
+      
     </div>
   </div>
 </section>
@@ -338,9 +354,37 @@
   </div>
 </section>
 
+<!-- ================= MENTIONS LEGALES ================= -->
+<section id="mentions" class="content-page">
+  <h2>Mentions légales</h2>
+  <p class="intro">Dernière mise à jour : décembre 2026.</p>
+  <div class="grid-2">
+    <div class="card"><h3>Éditeur du site</h3>
+      <p>Ce site est un portfolio personnel à but pédagogique, réalisé dans le cadre du BTS Services Informatiques aux Organisations (SIO), option SISR. Il n'a aucun but commercial.</p>
+      <p><b>Éditeur et directeur de la publication :</b> Johan MERAND, étudiant en BTS SIO<br>
+      <b>Établissement :</b> Lycée La Joliverie, Saint-Sébastien-sur-Loire<br>
+      <b>Contact :</b> j.merand@email.com</p></div>
+    <div class="card"><h3>Hébergement</h3>
+      <p>Le site est hébergé par GitHub Pages.<br>
+      <b>GitHub, Inc.</b><br>88 Colin P. Kelly Jr Street, San Francisco, CA 94107, États-Unis<br>
+      <a href="https://github.com" target="_blank" rel="noopener">github.com</a></p></div>
+    <div class="card"><h3>Propriété intellectuelle</h3>
+      <p>Les textes, schémas et le diaporama de veille sont des productions personnelles de l'éditeur. Les marques, normes et noms cités (Cisco, Windows, Docker, 3GPP, UIT-R, etc.) appartiennent à leurs propriétaires respectifs et sont cités à titre d'information.</p>
+      <p>Toute reproduction du contenu sans autorisation de l'éditeur est interdite.</p></div>
+    <div class="card"><h3>Sources</h3>
+      <p>Les informations de la veille technologique viennent des sources citées dans l'onglet Veille (Ericsson, ABI Research, IDTechEx, 5G-mag). Elles ont été reformulées avec mes propres mots.</p></div>
+    <div class="card"><h3>Données personnelles</h3>
+      <p>Ce site ne comporte ni formulaire ni espace de commentaires, et ne dépose pas de cookies de suivi. Aucune donnée n'est collectée par l'éditeur.</p>
+      <p>Le site charge des polices depuis Google Fonts, ce qui transmet l'adresse IP du visiteur à Google. GitHub peut aussi enregistrer des journaux techniques de connexion.</p>
+      <p>Conformément au RGPD et à la loi Informatique et Libertés, vous pouvez exercer vos droits d'accès, de rectification et de suppression en m'écrivant à l'adresse de contact ci-dessus.</p></div>
+    <div class="card"><h3>Responsabilité</h3>
+      <p>Les informations de ce site sont données à titre pédagogique. Malgré le soin apporté, elles peuvent contenir des erreurs ou ne plus être à jour. Les liens externes sont fournis à titre informatif et l'éditeur n'est pas responsable de leur contenu.</p></div>
+  </div>
+</section>
+
 </div>
 
-<footer><p>&copy; 2026 — Portfolio BTS SIO — Johan MERAND</p></footer>
+<footer><p>&copy; 2026 — Portfolio BTS SIO — Johan MERAND · <a href="#mentions" onclick="showPage('mentions')">Mentions légales</a></p></footer>
 
 <script>
 function showPage(id) {
